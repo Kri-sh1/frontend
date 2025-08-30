@@ -1,0 +1,49 @@
+{
+    "expo": {
+      "name": "Indoor Field Tracker",
+      "slug": "indoor-field-tracker",
+      "version": "1.0.0",
+      "orientation": "portrait",
+      "icon": "./assets/icon.png",
+      "userInterfaceStyle": "light",
+      "splash": {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#ffffff"
+      },
+      "assetBundlePatterns": [
+        "**/*"
+      ],
+      "ios": {
+        "supportsTablet": true,
+        "infoPlist": {
+          "NSLocationWhenInUseUsageDescription": "This app needs location access for real-time tracking and geo-fencing.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs location access for real-time tracking and geo-fencing."
+        }
+      },
+      "android": {
+        "adaptiveIcon": {
+          "foregroundImage": "./assets/adaptive-icon.png",
+          "backgroundColor": "#FFFFFF"
+        },
+        "permissions": [
+          "ACCESS_FINE_LOCATION",
+          "ACCESS_COARSE_LOCATION",
+          "ACCESS_BACKGROUND_LOCATION",
+          "ACCESS_WIFI_STATE",
+          "CHANGE_WIFI_STATE",
+          "WAKE_LOCK",
+          "RECEIVE_BOOT_COMPLETED"
+        ]
+      },
+      "web": {
+        "favicon": "./assets/favicon.png"
+      },
+      "plugins": [
+        "expo-location",
+        "expo-sensors",
+        "expo-notifications"
+      ]
+    }
+  }
+  
